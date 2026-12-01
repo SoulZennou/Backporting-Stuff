@@ -1,0 +1,50 @@
+/particle minecraft:trail{target:[-57.574, 73.0, 35.0], color:16711680, duration:40} ~ ~1 ~ 0.2 0.2 0.2 0 10
+/particle minecraft:block_crumble{block_state:{Name:"minecraft:diamond_block"}} ~ ~1 ~ 0.5 0.5 0.5 0.1 30
+/particle minecraft:block_crumble{block_state:{Name:"minecraft:dirt"}} ~ ~1 ~ 0.5 0.5 0.5 0.1 30
+/time set day
+/tp 10 70 10
+/particle minecraft:trail{target:[10.0, 70.0, 10.0], color:16711680, duration:40} ~ ~1 ~ 0.2 0.2 0.2 0 10
+/playsound minecraft:block.spawner.break block @p ~ ~ ~
+/playsound minecraft:block.spawner.hit block @p ~ ~ ~
+/time set day
+/summon minecraft:salmon ~ ~ ~ {type:"small"}
+/summon minecraft:salmon ~ ~ ~ {type:"medium"}
+/summon minecraft:salmon ~ ~ ~ {type:"large"}
+/summon minecraft:dolphin ~ ~ ~ {Age:-24000}
+/summon minecraft:squid ~ ~ ~ {Age:-24000}
+/summon minecraft:glow_squid ~ ~ ~ {Age:-40}
+/setblock ~ ~ ~ minecraft:acacia_door
+/gamerule doMobSpawning true
+/tick rate 100
+/effect clear
+/tick rate 1000
+/gamerule doMobSpawning true
+/tick rate 20
+/summon minecraft:dolphin ~ ~ ~ {Age:-24000}
+/summon minecraft:squid ~ ~ ~ {Age:-24000}
+/summon minecraft:glow_squid ~ ~ ~ {Age:-40}
+/execute if entity @e[type=minecraft:bat,distance=..80]
+/tick rate 1000
+/execute if entity @e[type=minecraft:bat,distance=..80]
+/tick rate 20
+/execute if entity @e[type=minecraft:bat,distance=..80]
+/kill @e[type=!minecraft:player]
+/time set midnight
+/execute if entity @e[type=minecraft:bat,distance=..80]
+/kill @e[type=!minecraft:player,type=!bat]
+/execute if entity @e[type=minecraft:bat,distance=..80]
+/kill @e[type=!minecraft:player]
+/execute if entity @e[type=minecraft:bat,distance=..80]
+/tick rate 20
+/tick rate 2000
+/tick rate 20
+/tick rate 2000
+/execute if entity @e[type=minecraft:bat,distance=..80]
+/tick rate 20
+/locate structure minecraft:stronghold
+/tp @s 48 ~ 2112
+/execute in minecraft:overworld run tp @s 48 ~ 2112
+/tp 0 100 0
+/summon minecraft:tnt ~ ~ ~ {fuse:40, explosion_power:12.0f}
+/summon minecraft:tnt ~ ~ ~ {fuse:10, explosion_power:12.0f}
+/summon minecraft:tnt ~ ~ ~ {fuse:10, explosion_power:0.5f}

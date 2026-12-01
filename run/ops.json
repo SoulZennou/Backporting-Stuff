@@ -1,0 +1,14 @@
+[
+  {
+    "uuid": "aca78b64-6a75-3fc3-ba8c-a6abb2a85b6d",
+    "name": "SoulZennou",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "380df991-f603-344c-a090-369bad2a924a",
+    "name": "Dev",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.soul.backporting_stuff.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "twentyone_two.additions.BackportEntityDataMixin",
+    "twentyone_two.additions.BackportLivingEntityMixin",
+    "twentyone_two.additions.BackportMobMixin",
+    "twentyone_two.additions.BatMixin",
+    "twentyone_two.additions.BreezeMixin",
+    "twentyone_two.additions.BundleItemMixin",
+    "twentyone_two.additions.FeatureFlagMixin",
+    "twentyone_two.additions.SpawnerSoundMixin",
+    "twentyone_two.additions.WolfMixin",
+    "twentyone_two.bug_fixes.HangingEntityMixin",
+    "twentyone_two.bug_fixes.LeashableMixin",
+    "twentyone_two.bug_fixes.ServerLevelMixin",
+    "twentyone_two.changes.MapItemSavedDataInvoker",
+    "twentyone_two.changes.MapItemSavedDataMixin",
+    "twentyone_two.changes.PrimedTntMixin",
+    "twentyone_two.changes.ServerGamePacketListenerMixin",
+    "twentyone_two.changes.SlimeBlockMixin",
+    "twentyone_two.changes.ThrownEnderpearlMixin",
+    "util.ModConfigSpecBuilderMixin"
+  ],
+  "client": [
+    "client.TranslatableContentsMixin",
+    "twentyone_two.additions.ClientBundleTooltipMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

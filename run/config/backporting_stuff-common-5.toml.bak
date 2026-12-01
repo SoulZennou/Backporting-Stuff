@@ -1,0 +1,23 @@
+#1.21.2: Bundles of Bravery
+[v1212]
+
+	#Bug Fixes
+	[v1212.bug_fixes]
+		#Prevents underwater explosions from destroying decorations
+		protUnderWaterDeco = true
+		#Prevent underwater explosions and non-player mobs (when mobGriefing is false) from breaking item frames, paintings, and armor stands
+		protectDecorations = true
+
+	#Gameplay Changes
+	[v1212.changes]
+		#Allow thrown ender pearls to load a 3x3 chunk area (1.21.2)
+		enderPearlChunkLoading = true
+		#Allow Breezes to attack targets within 4 blocks (1.21.2)
+		breezePointBlankAttack = true
+
+	#Additions
+	[v1212.additions]
+		#Enable small, medium, and large Salmon variants (1.21.2)
+		salmonSizeVariants = true
+		#Enable baby Dolphins, Squids, and Glow Squids (1.21.2)
+		aquaticBabies = true

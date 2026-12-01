@@ -1,0 +1,25 @@
+#backporting_stuff.configuration.category.v1212
+[v1212]
+
+	#backporting_stuff.configuration.category.v1212.bug_fixes
+	[v1212.bug_fixes]
+		#backporting_stuff.configuration.category.v1212.bug_fixes.mc_3697.tooltip
+		protUnderWaterDeco = true
+		#backporting_stuff.configuration.category.v1212.bug_fixes.mc_1673.tooltip
+		protMobGriefingDeco = true
+
+	#backporting_stuff.configuration.category.v1212.changes
+	[v1212.changes]
+		#Allow thrown ender pearls to load a 3x3 chunk area (1.21.2)
+		enderPearlChunkLoading = true
+		#Allow Breezes to attack targets within 4 blocks (1.21.2)
+		breezePointBlankAttack = true
+		#backporting_stuff.configuration.category.v1212.changes.ssbnd.tooltip
+		sneakSlimeBlockNoDamage = true
+
+	#backporting_stuff.configuration.category.v1212.additions
+	[v1212.additions]
+		#Enable small, medium, and large Salmon variants (1.21.2)
+		salmonSizeVariants = true
+		#Enable baby Dolphins, Squids, and Glow Squids (1.21.2)
+		aquaticBabies = true

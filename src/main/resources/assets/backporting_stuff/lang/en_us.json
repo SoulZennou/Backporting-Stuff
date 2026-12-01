@@ -1,0 +1,22 @@
+{
+  "backporting_stuff.configuration.mod_name": "Backporting Stuff Config",
+  "backporting_stuff.configuration.category.general": "Backported Features",
+  "backporting_stuff.configuration.category.v1212": "1.21.2: Bundles of Bravery",
+  "backporting_stuff.configuration.category.v1212.bug_fixes": "Bug Fixes",
+  "backporting_stuff.configuration.category.v1212.bug_fixes.mc_3697": "MC-3697",
+  "backporting_stuff.configuration.category.v1212.bug_fixes.mc_3697.tooltip": "Prevents underwater explosions from breaking decorations",
+  "backporting_stuff.configuration.category.v1212.bug_fixes.mc_1673": "MC-1673",
+  "backporting_stuff.configuration.category.v1212.bug_fixes.mc_1673.tooltip": "Prevent mobs (if mobGriefing is false) from breaking decorations",
+  "backporting_stuff.configuration.category.v1212.changes": "Changes",
+  "backporting_stuff.configuration.category.v1212.changes.ssbnd": "Sneak No Fall Damage - Slime Block",
+  "backporting_stuff.configuration.category.v1212.changes.ssbnd.tooltip": "Prevent inflicting fall damage when falling on a Slime Block while sneaking",
+  "backporting_stuff.configuration.category.v1212.changes.epchl": "Ender Pearl Chunk Loading",
+  "backporting_stuff.configuration.category.v1212.changes.epchl.tooltip": "Allows thrown ender pearls to load and tick (3x3) chunks as they fly",
+  "backporting_stuff.configuration.category.v1212.additions": "Additions",
+  "backporting_stuff.configuration.category.v1212.additions.bpba": "Breeze Point-Blank Attack",
+  "backporting_stuff.configuration.category.v1212.additions.bpba.tooltip": "Allows Breezes to shoot wind charges at targets closer than 4 blocks",
+  "backporting_stuff.configuration.category.v1212.additions.ssv": "Salmon Size Variants",
+  "backporting_stuff.configuration.category.v1212.additions.ssv.tooltip": "Enables small, medium, and large Salmon sizes",
+  "backporting_stuff.configuration.category.v1212.additions.ab": "Aquatic Babies",
+  "backporting_stuff.configuration.category.v1212.additions.ab.tooltip": "Enables baby variants for Dolphins, Squids, and Glow Squids"
+}

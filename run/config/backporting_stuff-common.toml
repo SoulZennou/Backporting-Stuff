@@ -1,0 +1,25 @@
+#backporting_stuff.configuration.category.v1212
+[v1212]
+
+	#backporting_stuff.configuration.category.v1212.bug_fixes
+	[v1212.bug_fixes]
+		#backporting_stuff.configuration.category.v1212.bug_fixes.mc_3697.tooltip
+		protUnderWaterDeco = true
+		#backporting_stuff.configuration.category.v1212.bug_fixes.mc_1673.tooltip
+		protMobGriefingDeco = true
+
+	#backporting_stuff.configuration.category.v1212.changes
+	[v1212.changes]
+		#backporting_stuff.configuration.category.v1212.changes.epchl.tooltip
+		enderPearlChunkLoading = true
+		#backporting_stuff.configuration.category.v1212.changes.ssbnd.tooltip
+		sneakSlimeBlockNoDamage = true
+
+	#backporting_stuff.configuration.category.v1212.additions
+	[v1212.additions]
+		#backporting_stuff.configuration.category.v1212.additions.ssv.tooltip
+		salmonSizeVariants = true
+		#backporting_stuff.configuration.category.v1212.additions.ab.tooltip
+		aquaticBabies = true
+		#backporting_stuff.configuration.category.v1212.additions.bpba.tooltip
+		breezePointBlankAttack = true
