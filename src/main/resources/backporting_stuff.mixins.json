@@ -10,12 +10,14 @@
     "twentyone_two.additions.BatMixin",
     "twentyone_two.additions.BreezeMixin",
     "twentyone_two.additions.BundleItemMixin",
+    "twentyone_two.additions.DamageSourceMaceMixin",
     "twentyone_two.additions.FeatureFlagMixin",
     "twentyone_two.additions.SpawnerSoundMixin",
     "twentyone_two.additions.WolfMixin",
     "twentyone_two.bug_fixes.HangingEntityMixin",
     "twentyone_two.bug_fixes.LeashableMixin",
     "twentyone_two.bug_fixes.ServerLevelMixin",
+    "twentyone_two.changes.EntityPortalCooldownMixin",
     "twentyone_two.changes.MapItemSavedDataInvoker",
     "twentyone_two.changes.MapItemSavedDataMixin",
     "twentyone_two.changes.PrimedTntMixin",
@@ -25,6 +27,9 @@
     "util.ModConfigSpecBuilderMixin"
   ],
   "client": [
+    "client.GuiOxygenMixin",
+    "client.LevelRendererOutlineMixin",
+    "client.RecipeBookComponentMixin",
     "client.TranslatableContentsMixin",
     "twentyone_two.additions.ClientBundleTooltipMixin"
   ],

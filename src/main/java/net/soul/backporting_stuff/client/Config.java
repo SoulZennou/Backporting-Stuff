@@ -22,8 +22,9 @@ public class Config {
     public static final ModConfigSpec.BooleanValue SALMON_SIZE_VARIANTS;
     public static final ModConfigSpec.BooleanValue AQUATIC_BABIES;
 
+    // 1.21.2 - Additions
     public static final ModConfigSpec.BooleanValue BREEZE_POINT_BLANK_ATTACK;
-
+    public static final ModConfigSpec.BooleanValue HIGH_CONTRAST_BLOCK_OUTLINES;
     static {
         // 1.21.2
         BUILDER.commentKey("backporting_stuff.configuration.category.v1212")
@@ -75,6 +76,10 @@ public class Config {
                 .commentKey("backporting_stuff.configuration.category.v1212.additions.ab.tooltip")
                 .translation("backporting_stuff.configuration.category.v1212.additions.ab")
                 .define("aquaticBabies", true);
+        HIGH_CONTRAST_BLOCK_OUTLINES = BUILDER
+                .commentKey("backporting_stuff.configuration.category.v1212.additions.hcbo.tooltip")
+                .translation("backporting_stuff.configuration.category.v1212.additions.hcbo")
+                .define("highContrastBlockOutlines", false);
         RAW_BUILDER.pop();
 
         RAW_BUILDER.pop();
@@ -94,6 +99,7 @@ public class Config {
 
     // 1.21.2 - Additions
     public static boolean breezePointBlankAttack = true;
+    public static boolean highContrastBlockOutlines = false;
 
     @SubscribeEvent
     static void onLoad(final ModConfigEvent event) {
@@ -110,5 +116,6 @@ public class Config {
         aquaticBabies = AQUATIC_BABIES.get();
 
         breezePointBlankAttack = BREEZE_POINT_BLANK_ATTACK.get();
+        highContrastBlockOutlines = HIGH_CONTRAST_BLOCK_OUTLINES.get();
     }
 }

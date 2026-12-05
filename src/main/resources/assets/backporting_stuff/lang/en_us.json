@@ -18,5 +18,7 @@
   "backporting_stuff.configuration.category.v1212.additions.ssv": "Salmon Size Variants",
   "backporting_stuff.configuration.category.v1212.additions.ssv.tooltip": "Enables small, medium, and large Salmon sizes",
   "backporting_stuff.configuration.category.v1212.additions.ab": "Aquatic Babies",
-  "backporting_stuff.configuration.category.v1212.additions.ab.tooltip": "Enables baby variants for Dolphins, Squids, and Glow Squids"
+  "backporting_stuff.configuration.category.v1212.additions.ab.tooltip": "Enables baby variants for Dolphins, Squids, and Glow Squids",
+  "backporting_stuff.configuration.category.v1212.additions.hcbo": "High Contrast Block Outlines",
+  "backporting_stuff.configuration.category.v1212.additions.hcbo.tooltip": "Renders targeted block outlines in high-contrast cyan (1.21.2 accessibility feature)"
 }

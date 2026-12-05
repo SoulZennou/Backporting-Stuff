@@ -75,6 +75,13 @@ public class ClothConfigScreen {
                 .setSaveConsumer(Config.AQUATIC_BABIES::set)
                 .build());
 
+        v1212_additions.add(entryBuilder
+                .startBooleanToggle(Component.translatable("backporting_stuff.configuration.category.v1212.additions.hcbo"), Config.HIGH_CONTRAST_BLOCK_OUTLINES.get())
+                .setDefaultValue(false)
+                .setTooltip(Component.translatable("backporting_stuff.configuration.category.v1212.additions.hcbo.tooltip"))
+                .setSaveConsumer(Config.HIGH_CONTRAST_BLOCK_OUTLINES::set)
+                .build());
+
         v1212.add(v1212_bugFixes.build());
         v1212.add(v1212_changes.build());
         v1212.add(v1212_additions.build());

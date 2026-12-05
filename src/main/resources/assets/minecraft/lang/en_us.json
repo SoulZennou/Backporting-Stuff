@@ -19,5 +19,8 @@
   "item.minecraft.purple_bundle": "Purple Bundle",
   "item.minecraft.red_bundle": "Red Bundle",
   "item.minecraft.white_bundle": "White Bundle",
-  "item.minecraft.yellow_bundle": "Yellow Bundle"
+  "item.minecraft.yellow_bundle": "Yellow Bundle",
+
+  "death.attack.mace_smash": "%1$s was smashed by %2$s",
+  "death.attack.mace_smash.item": "%1$s was smashed by %2$s with %3$s"
 }
